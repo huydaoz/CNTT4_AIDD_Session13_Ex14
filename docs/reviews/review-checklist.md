@@ -1,12 +1,12 @@
 # Bộ Review Chung (Review Checklist)
 
-Tài liệu này dùng chung cho cả nhóm để review mã nguồn trên `starter-booking-app` và `ai-trip-planner` chỉ bằng một câu giao việc, đảm bảo kết quả đầu ra đồng nhất và so sánh được giữa các thành viên.
+Tài liệu này dùng chung cho cả nhóm để review mã nguồn trên `starter-booking-app` chỉ bằng một câu giao việc, đảm bảo kết quả đầu ra đồng nhất và so sánh được giữa các thành viên.
 
 ---
 
 ## 1. Phạm vi (Scope)
 
-- **Áp dụng cho**: Toàn bộ mã nguồn backend, frontend, cấu hình và test trong repo được chỉ định (`starter-booking-app` hoặc `ai-trip-planner`).
+- **Áp dụng cho**: Toàn bộ mã nguồn backend, frontend, cấu hình và test trong repo `starter-booking-app`.
 - **Trọng tâm kiểm tra**:
   1. Bảo mật & Bí mật (Secrets, Auth, CORS, Injection).
   2. Kiểm tra đầu vào & Xử lý lỗi (Input Validation, Error Handling, HTTP status).
